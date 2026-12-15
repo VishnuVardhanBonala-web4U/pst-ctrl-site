@@ -1,0 +1,399 @@
+{
+  "pageInfo": {
+    "title": "Safe Home Pest Control | Pest Control Services Across India",
+    "description": "Termite, cockroach, bed bug, rodent and mosquito control across India. Safe treatments, trained experts and service guarantee.",
+    "keywords": [
+      "safe home pest control",
+      "safe home pest control services",
+      "safehome pest control",
+      "safe home pest control number",
+      "pest control services near me",
+      "termite treatment",
+      "cockroach treatment",
+      "bed bugs treatment",
+      "pest control services in India",
+      "pest control all over India",
+      "pest control service",
+      "pest control near me",
+      "termite control",
+      "cockroach control",
+      "bed bug treatment",
+      "rodent control",
+      "mosquito control",
+      "home pest control",
+      "office pest control",
+      "safe pest control for children and pets"
+    ]
+  },
+  "home": {
+    "hero": {
+      "heading": "Safe, Fast & Guaranteed Pest Control",
+      "subheading": "Trusted pest control service for homes, offices and shops.",
+      "trustPoints": [
+        "Affordable prices",
+        "Safe for children & pets",
+        "Service guarantee"
+      ]
+    },
+    "services": {
+      "heading": "Pest Control Services We Offer",
+      "subheading": "Whatever the pest, we have a safe and proven solution.",
+      "viewAll": "View All Services"
+    },
+    "demo": {
+      "heading": "See How We Clear Pests",
+      "subheading": "Two trained technicians at work: one sprays the rooms, the other pumps medicine into the termite pipe system under the floor.",
+      "sceneDescription": "Animation: cockroaches crawl into a room and a technician sprays them. Outside, a second technician pumps medicine into the pipe system under the floor, which stops termites. Then the home is pest-free.",
+      "steps": [
+        {
+          "title": "Inspect",
+          "description": "We find where the pests hide and where they come in."
+        },
+        {
+          "title": "Spray",
+          "description": "Cockroaches, ants and other insects are treated with safe, approved sprays."
+        },
+        {
+          "title": "Termite Pipes",
+          "description": "For termites, medicine is pumped into pipes under the floor. It spreads into the soil and stops termites from getting in."
+        },
+        {
+          "title": "Pest-Free",
+          "description": "Your home is clean and protected, and we guarantee the result."
+        }
+      ]
+    },
+    "termite3d": {
+      "heading": "See How We Protect Your Home From Termites",
+      "subheading": "Pipes under the floor spread termite medicine into the soil. It forms a safe barrier that stops termites before they reach your house.",
+      "watchHint": "Drag with the mouse to turn the building and look around. Watch the medicine flow in the pipes and the termites stop at it.",
+      "sceneDescription": "3D picture of an apartment building. The see-through ground floor shows termite pipes under the floor tiles, along the walls of every room. Medicine flows in the pipes and soaks into the soil under the building. Termites come through the soil, reach the blue medicine and stop.",
+      "legend": [
+        "Termite pipe system",
+        "Chemical barrier",
+        "Blocked termites"
+      ],
+      "zoomInLabel": "Zoom in",
+      "zoomOutLabel": "Zoom out",
+      "resetLabel": "Reset view",
+      "dragPill": "Drag to rotate",
+      "partLabels": {
+        "building": "Your building",
+        "pipe": "Pipes under floor tiles",
+        "medicine": "Medicine in the soil",
+        "termite": "Termite",
+        "barrel": "Medicine tank",
+        "tap": "Tap: closed after filling, open to refill"
+      },
+      "contactPrompt": "Want this protection for your building?",
+      "whatsAppShort": "WhatsApp",
+      "layerLabels": {
+        "full": "Full view",
+        "open": "Open building",
+        "beforeFloor": "Before flooring",
+        "afterFloor": "After flooring",
+        "pipesOnly": "Pipes only",
+        "filling": "Filling"
+      },
+      "layerCaptions": {
+        "full": "The building from outside. After filling, the tank is taken away and the tap is closed; open it again to refill later.",
+        "open": "Upper floors removed: look into the ground-floor rooms.",
+        "beforeFloor": "Before flooring: pipes are laid along the walls of every room.",
+        "afterFloor": "After flooring: tiles are laid and the pipes are hidden under them.",
+        "pipesOnly": "Only the pipe network, medicine and termites.",
+        "filling": "Filling: the tank is connected and the tap is open, so the medicine flows into the pipes."
+      },
+      "seeInside": "See inside:",
+      "playTour": "Play auto tour",
+      "pauseTour": "Pause auto tour"
+    },
+    "whyChooseUs": {
+      "heading": "Why Customers Choose Us",
+      "subheading": "Honest work, safe products and results that last.",
+      "items": [
+        {
+          "title": "Trained & Experienced Experts",
+          "description": "Our technicians are trained to find the real cause and treat it properly."
+        },
+        {
+          "title": "Safe for Family & Pets",
+          "description": "We use approved products and tell you exactly how to stay safe after treatment."
+        },
+        {
+          "title": "Service Guarantee",
+          "description": "If the pests return within the guarantee period, we treat again for free."
+        },
+        {
+          "title": "On-Time & Affordable",
+          "description": "Clear prices up front, and we arrive when we say we will."
+        }
+      ]
+    },
+    "stats": {
+      "yearsOfExperience": "Years of Experience",
+      "happyCustomers": "Happy Customers",
+      "trainedTechnicians": "Trained Technicians",
+      "averageRating": "Average Rating"
+    },
+    "testimonials": {
+      "heading": "What Our Customers Say",
+      "subheading": "Real feedback from homes and businesses we have served.",
+      "viewAll": "See All Reviews"
+    }
+  },
+  "common": {
+    "learnMore": "Learn more",
+    "skipToContent": "Skip to main content",
+    "backToTop": "Back to top"
+  },
+  "callToAction": {
+    "heading": "Have a pest problem? Talk to us today.",
+    "subheading": "Call or message us on WhatsApp for a quick, free quote."
+  },
+  "servicesPage": {
+    "title": "Our Pest Control Services",
+    "description": "Termite, cockroach, bed bug, rodent, mosquito and ant control with safe treatments and a service guarantee.",
+    "heading": "Our Pest Control Services",
+    "subheading": "Safe, effective treatment for every kind of pest, at your home, office or shop."
+  },
+  "servicePage": {
+    "backToServices": "← All Services",
+    "overviewHeading": "About This Service",
+    "howWeWork": {
+      "heading": "How We Work",
+      "steps": [
+        {
+          "title": "Free Inspection",
+          "description": "We visit, find where the pests are coming from, and explain the plan and price."
+        },
+        {
+          "title": "Safe Treatment",
+          "description": "Our trained team treats the problem areas using approved products."
+        },
+        {
+          "title": "Follow-up & Guarantee",
+          "description": "We check back after the treatment and treat again for free if the pests return."
+        }
+      ]
+    },
+    "methodsHeading": "How We Treat It",
+    "pipeDiagram": {
+      "heading": "How the Termite Pipe System Works",
+      "intro": "Pipes are laid in a grid under the floor before concrete is poured. Medicine flows through them into the soil and forms a protective zone, so termites cannot get through to the building.",
+      "legend": [
+        "Floor slab",
+        "Pipe network under the floor",
+        "Injection point (outside the house)",
+        "Treated soil barrier"
+      ]
+    },
+    "faqHeading": "Common Questions",
+    "faqs": [
+      {
+        "question": "Is the treatment safe for children and pets?",
+        "answer": "Yes. We use approved products and tell you how long to keep the area empty and how to stay safe."
+      },
+      {
+        "question": "How long does a visit take?",
+        "answer": "Most homes take 1 to 2 hours, depending on the size of the place and the type of pest."
+      },
+      {
+        "question": "Do you give a service guarantee?",
+        "answer": "Yes. If the pests return during the guarantee period, we treat again for free."
+      }
+    ],
+    "otherServicesHeading": "Other Services"
+  },
+  "productsPage": {
+    "title": "Products We Use",
+    "description": "Approved, safe pest control products used by our trained technicians for termites, cockroaches, rodents, mosquitoes and more.",
+    "heading": "Products We Use",
+    "subheading": "Approved products, chosen for strong results and safe use around your family.",
+    "usedForLabel": "Used for",
+    "safetyNote": "All products are used only by our trained technicians, and we tell you how to stay safe after every treatment."
+  },
+  "galleryPage": {
+    "title": "Before & After Gallery",
+    "description": "See real results of our pest control work: before and after photos from homes, kitchens and offices.",
+    "heading": "Before & After",
+    "subheading": "See the difference our treatment makes.",
+    "beforeLabel": "Before",
+    "afterLabel": "After",
+    "photosHeading": "Pest Control in Pictures",
+    "photosSubheading": "The pests we remove and the safe methods we use.",
+    "equipmentHeading": "Our Equipment",
+    "equipmentSubheading": "The tools we use to treat your home safely."
+  },
+  "testimonialsPage": {
+    "title": "Customer Reviews",
+    "description": "Watch video reviews and read what customers say about our pest control service.",
+    "heading": "Customer Reviews",
+    "subheading": "Hear from the people we have helped.",
+    "videoHeading": "Video Reviews",
+    "writtenHeading": "Written Reviews"
+  },
+  "areasPage": {
+    "title": "Areas We Serve - All States of India",
+    "description": "Pest control service in all states of India: Hyderabad, Bengaluru, Chennai, Mumbai, Delhi, Kolkata, Pune and many more cities. Call or message us to book.",
+    "heading": "Areas We Serve",
+    "subheading": "We serve homes, offices and shops in every state of India. Find your state and major cities below.",
+    "notListedHeading": "Don't see your city?",
+    "notListedText": "We may still be able to help. Call or message us and we will confirm.",
+    "citiesLabel": "Cities & areas"
+  },
+  "aboutPage": {
+    "title": "About Us",
+    "description": "Learn about our pest control business: our story, our values, our licenses and the team behind the service.",
+    "heading": "About Us",
+    "subheading": "A trusted pest control team that keeps your home safe, clean and pest-free.",
+    "storyHeading": "Our Story",
+    "storyParagraphs": [
+      "We started as a small team of two, after seeing how many families struggled with pests and unsafe treatments. Today we are a team of trained technicians serving homes, offices and shops across the region.",
+      "Our approach is simple: find the real cause, treat it with approved products, explain everything clearly, and stand behind our work with a service guarantee."
+    ],
+    "valuesHeading": "What We Stand For",
+    "values": [
+      {
+        "title": "Honest Advice",
+        "description": "We tell you what is really needed, and we never sell treatments you do not need."
+      },
+      {
+        "title": "Safety First",
+        "description": "Approved products, trained technicians and clear safety instructions every time."
+      },
+      {
+        "title": "Lasting Results",
+        "description": "We fix the cause, not just the symptom, and we come back if the problem returns."
+      }
+    ],
+    "certificationsHeading": "Licenses & Certificates",
+    "certifications": [
+      "Pest control operator license",
+      "Trained and certified technicians",
+      "Approved and registered products only"
+    ],
+    "teamHeading": "Meet Our Team"
+  },
+  "faqPage": {
+    "title": "Frequently Asked Questions",
+    "description": "Answers to common questions about booking, price, safety and results of our pest control service.",
+    "heading": "Frequently Asked Questions",
+    "subheading": "Quick answers to the questions customers ask us most."
+  },
+  "contactPage": {
+    "title": "Contact Us",
+    "description": "Call, WhatsApp or message us on Instagram, or send an enquiry. We reply quickly and give a free quote.",
+    "heading": "Contact Us",
+    "subheading": "Call, message or send an enquiry. We reply quickly and give a free quote.",
+    "methods": {
+      "call": "Call Us",
+      "whatsApp": "WhatsApp",
+      "instagram": "Instagram",
+      "email": "Email",
+      "address": "Our Address",
+      "workingHours": "Working Hours"
+    },
+    "formHeading": "Send Us an Enquiry",
+    "formSubheading": "Fill in the form and we will contact you soon.",
+    "mapHeading": "Find Us",
+    "form": {
+      "nameLabel": "Your Name",
+      "phoneLabel": "Phone Number",
+      "serviceLabel": "Service Needed",
+      "servicePlaceholder": "Select a service",
+      "otherServiceOption": "Not sure / Other",
+      "messageLabel": "Message (optional)",
+      "submitButton": "Send Enquiry",
+      "sendingButton": "Sending...",
+      "successMessage": "Thank you! We have received your enquiry and will contact you soon.",
+      "errorMessage": "Sorry, we could not send your enquiry. Please call or message us on WhatsApp instead."
+    },
+    "whatsAppForm": {
+      "heading": "Send Enquiry on WhatsApp",
+      "subheading": "Fill in your details. WhatsApp opens with your message ready, just press send.",
+      "cityLabel": "Your City / Area",
+      "submitButton": "Send on WhatsApp",
+      "hint": "No sign-up needed. We reply on WhatsApp.",
+      "openedMessage": "WhatsApp is opening. Press send there to reach us.",
+      "messageTemplate": "👋 Hello Safe Home Pest Control,\nI would like to book a pest control service.\n\n👤 Name: {name}\n📍 City / Area: {city}\n🗺️ Location: I will share my WhatsApp location pin below\n🐜 Service needed: {service}\n🏢 Property type: {propertyType}\n📐 Area: {area} sq ft\n🏬 Floors: {floors}\n🛏️ Rooms / BHK: {rooms}\n🕒 Preferred date & time: {time}\n💬 Details: {details}\n\n🎤 You can also send a voice note or photos after this message. Our team will contact you shortly.\n\nPlease share the price and the next available slot. Thank you!",
+      "propertyTypeLabel": "Property Type",
+      "propertyTypes": [
+        "House / Independent home",
+        "Apartment / Flat",
+        "Villa",
+        "Office",
+        "Shop / Showroom",
+        "Restaurant / Hotel",
+        "Warehouse / Factory",
+        "Other"
+      ],
+      "areaLabel": "Area (sq ft)",
+      "areaPlaceholder": "e.g. 1200",
+      "floorsLabel": "Number of Floors",
+      "floorOptions": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6 or more"
+      ],
+      "roomsLabel": "Rooms / BHK",
+      "roomOptions": [
+        "1 RK / Studio",
+        "1 BHK",
+        "2 BHK",
+        "3 BHK",
+        "4 BHK",
+        "5 BHK or more",
+        "Not applicable"
+      ],
+      "timeLabel": "Preferred Date & Time (optional)",
+      "timePlaceholder": "e.g. Tomorrow morning",
+      "selectPlaceholder": "Select"
+    }
+  },
+  "pestTypes": {
+    "heading": "Whatever Bugs You, We Remove It",
+    "subheading": "From kitchen cockroaches to hidden termites, we find the source, treat it safely and keep your home pest-free.",
+    "notListed": "Do not see your pest here? Call or WhatsApp us. We treat many more types."
+  },
+  "areasBanner": {
+    "heading": "We Serve All States of India",
+    "text": "From big cities to small towns, our team reaches your door. Check if we cover your city."
+  },
+  "contact": {
+    "callNow": "Call Now",
+    "chatOnWhatsApp": "Chat on WhatsApp",
+    "tapToCall": "Tap to call",
+    "tapToChat": "Tap to chat",
+    "messageOnInstagram": "Message on Instagram",
+    "whatsAppGreeting": "👋 Hello Safe Home Pest Control,\nI would like to book a pest control service.\n\n✏️ Please fill in the details below:\n👤 Name:\n📍 Area / Address:\n🗺️ Location (I will share my WhatsApp location pin below):\n🐜 Pest problem:\n🏢 Property type (house / apartment / villa / office / shop):\n📐 Area in sq ft:\n🏬 Number of floors:\n🛏️ Number of rooms / BHK:\n🕒 Preferred date & time:\n\n🎤 You can also send a voice note or photos after this message. Our team will contact you shortly.\n\nPlease share the price and the next available slot. Thank you!"
+  },
+  "navigation": {
+    "mainMenuLabel": "Main menu",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "home": "Home",
+    "services": "Services",
+    "products": "Products",
+    "gallery": "Gallery",
+    "testimonials": "Testimonials",
+    "about": "About Us",
+    "areas": "Areas We Serve",
+    "faq": "FAQ",
+    "contact": "Contact"
+  },
+  "footer": {
+    "aboutText": "Safe and effective pest control for homes, offices and shops. Trained experts, approved treatments and a service guarantee.",
+    "quickLinksHeading": "Quick Links",
+    "contactHeading": "Contact Us",
+    "workingHoursHeading": "Working Hours",
+    "followUsHeading": "Follow Us",
+    "rightsReserved": "All rights reserved."
+  },
+  "languageSwitcher": {
+    "label": "Language",
+    "changeHint": "Change language"
+  }
+}

@@ -1,0 +1,867 @@
+@import "tailwindcss";
+
+/*
+ * By default Tailwind switches "hover" effects off on touch screens (and in the browser's phone view).
+ * This line keeps them on everywhere, so a tap or a mouse both show the animations.
+ */
+@custom-variant hover (&:hover);
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+/*
+ * THEME. To recolour the whole website, change the numbers in this block only.
+ * "brand" = main colour (teal green). "accent" = warm highlight (amber) for the most important buttons and small details.
+ */
+@theme {
+  --color-brand-50: #f0fdfa;
+  --color-brand-100: #ccfbf1;
+  --color-brand-200: #99f6e4;
+  --color-brand-300: #5eead4;
+  --color-brand-400: #2dd4bf;
+  --color-brand-500: #14b8a6;
+  --color-brand-600: #0d9488;
+  --color-brand-700: #0f766e;
+  --color-brand-800: #115e59;
+  --color-brand-900: #134e4a;
+  --color-brand-950: #042f2e;
+
+  --color-accent-300: #fcd34d;
+  --color-accent-400: #fbbf24;
+  --color-accent-500: #f59e0b;
+  --color-accent-600: #d97706;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  /* The browser picks the font that has the letters it needs: Poppins for English and Hindi, Noto Sans Telugu for Telugu. */
+  --font-sans: var(--font-english), var(--font-telugu), sans-serif;
+}
+
+/* Animations. Used in components as animate-fade-up, animate-fade-down, animate-float, animate-pulse-ring. */
+@theme {
+  --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+  /* Slight overshoot at the end, so things feel springy. */
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --shadow-soft: 0 8px 30px rgb(15 118 110 / 0.08);
+  --shadow-lift: 0 18px 45px rgb(15 118 110 / 0.18);
+  --shadow-glass: 0 8px 32px rgb(4 47 46 / 0.25);
+  --animate-fade-up: fade-up 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+  --animate-fade-down: fade-down 0.35s cubic-bezier(0.22, 1, 0.36, 1) both;
+  --animate-float: float 3s ease-in-out infinite;
+  --animate-pulse-ring: pulse-ring 2.2s ease-out infinite;
+  --animate-blob: blob 14s ease-in-out infinite;
+  --animate-gradient: gradient-shift 14s ease infinite;
+  --animate-shine: shine 0.9s ease-in-out;
+  --animate-wiggle: wiggle 0.7s ease-in-out;
+  --animate-pulse-gold: pulse-gold 2.2s ease-out infinite;
+  --animate-pop: pop 0.25s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+  --animate-wave-slow: wave-drift 26s linear infinite;
+  --animate-wave-medium: wave-drift 18s linear infinite reverse;
+  --animate-wave-fast: wave-drift 12s linear infinite;
+  --animate-wave-front: wave-drift 7s linear infinite reverse;
+  --animate-bubble-rise: bubble-rise 12s ease-in infinite;
+  --animate-light-beam: light-beam 10s ease-in-out infinite;
+  --animate-twinkle: twinkle 3s ease-in-out infinite;
+
+  /* Wave picture is twice as wide as the screen, so sliding it half way loops with no jump. */
+  @keyframes wave-drift {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(-50%);
+    }
+  }
+
+  /* Small bubbles floating up and fading out at the top of the banner. */
+  @keyframes bubble-rise {
+    0% {
+      opacity: 0;
+      transform: translate(0, 0) scale(0.6);
+    }
+    15% {
+      opacity: 0.9;
+    }
+    50% {
+      transform: translate(22px, -260px) scale(0.95);
+    }
+    100% {
+      opacity: 0;
+      transform: translate(-18px, -560px) scale(1.15);
+    }
+  }
+
+  /* Wide soft stripe of light sliding slowly across a banner, like sunlight through water. */
+  @keyframes light-beam {
+    0% {
+      opacity: 0;
+      transform: translateX(-60vw) skewX(-20deg);
+    }
+    30%,
+    70% {
+      opacity: 1;
+    }
+    100% {
+      opacity: 0;
+      transform: translateX(110vw) skewX(-20deg);
+    }
+  }
+
+  /* Tiny star that fades in and out. */
+  @keyframes twinkle {
+    0%,
+    100% {
+      opacity: 0.1;
+      transform: scale(0.6);
+    }
+    50% {
+      opacity: 1;
+      transform: scale(1.2);
+    }
+  }
+
+  @keyframes fade-up {
+    from {
+      opacity: 0;
+      transform: translateY(24px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  @keyframes fade-down {
+    from {
+      opacity: 0;
+      transform: translateY(-8px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  @keyframes float {
+    0%,
+    100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-6px);
+    }
+  }
+
+  @keyframes pulse-ring {
+    0% {
+      box-shadow: 0 0 0 0 rgb(22 163 74 / 0.5);
+    }
+    70%,
+    100% {
+      box-shadow: 0 0 0 14px rgb(22 163 74 / 0);
+    }
+  }
+
+  /* Soft colourful shapes drifting slowly behind the big banners. */
+  @keyframes blob {
+    0%,
+    100% {
+      transform: translate(0, 0) scale(1);
+    }
+    33% {
+      transform: translate(30px, -40px) scale(1.15);
+    }
+    66% {
+      transform: translate(-25px, 25px) scale(0.9);
+    }
+  }
+
+  /* Slowly moving colours inside the green banners. */
+  @keyframes gradient-shift {
+    0%,
+    100% {
+      background-position: 0% 50%;
+    }
+    50% {
+      background-position: 100% 50%;
+    }
+  }
+
+  /* White light that sweeps across a button when the mouse is over it. */
+  @keyframes shine {
+    from {
+      left: -60%;
+    }
+    to {
+      left: 140%;
+    }
+  }
+
+  /* Small playful shake, used on icons when the mouse is over their card. */
+  @keyframes wiggle {
+    0%,
+    100% {
+      transform: rotate(0) scale(1);
+    }
+    20% {
+      transform: rotate(-14deg) scale(1.15);
+    }
+    45% {
+      transform: rotate(12deg) scale(1.15);
+    }
+    70% {
+      transform: rotate(-6deg) scale(1.1);
+    }
+  }
+
+  /* Gold glowing ring that pulses outward, for the page you are on and the Call button. */
+  @keyframes pulse-gold {
+    0% {
+      box-shadow: 0 0 0 0 rgb(251 191 36 / 0.55);
+    }
+    70%,
+    100% {
+      box-shadow: 0 0 0 12px rgb(251 191 36 / 0);
+    }
+  }
+
+  /* Small pop-open used by drop-down lists. */
+  @keyframes pop {
+    from {
+      opacity: 0;
+      transform: translateY(-6px) scale(0.92);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+}
+
+/* Scroll reveal. ScrollReveal.tsx sets data-reveal to "hidden", then "shown", as the visitor scrolls. */
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  [data-reveal="hidden"] {
+    opacity: 0;
+    transform: translateY(32px);
+    will-change: opacity, transform;
+  }
+
+  [data-reveal="shown"] {
+    opacity: 1;
+    transform: none;
+    transition:
+      opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1),
+      transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+    transition-delay: var(--reveal-delay, 0ms);
+  }
+
+  /* Each page fades in softly when the visitor opens it. */
+  main {
+    animation: fade-in 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+}
+
+/* Phones and small tablets: the big blurred blobs and the moving gradients repaint the screen every frame and drain the battery. They stay still here. */
+@media (max-width: 767px) {
+  .animate-blob,
+  .animate-gradient {
+    animation: none !important;
+  }
+}
+
+/* People who switched on "reduce motion" in their phone or computer get no movement at all. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+html {
+  /* Keeps a page section from hiding under the sticky header after a link jump. */
+  scroll-padding-top: 5rem;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
+
+/* Extra reveal styles: some things slide in from the side or grow, so the page does not feel repetitive. */
+@media (prefers-reduced-motion: no-preference) {
+  [data-reveal="hidden"][data-reveal-from="left"] {
+    transform: translateX(-40px);
+  }
+
+  [data-reveal="hidden"][data-reveal-from="right"] {
+    transform: translateX(40px);
+  }
+
+  [data-reveal="hidden"][data-reveal-from="zoom"] {
+    transform: scale(0.85);
+  }
+}
+
+/* Thin bar at the very top of the screen that fills up while the visitor scrolls down the page. */
+.scroll-progress {
+  display: none;
+}
+
+@supports (animation-timeline: scroll()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .scroll-progress {
+      display: block;
+      position: fixed;
+      inset: 0 0 auto 0;
+      z-index: 60;
+      height: 3px;
+      transform-origin: left;
+      background: linear-gradient(to right, var(--color-brand-400), var(--color-accent-400));
+      animation: fill-progress linear both;
+      animation-timeline: scroll(root);
+    }
+
+    @keyframes fill-progress {
+      from {
+        transform: scaleX(0);
+      }
+      to {
+        transform: scaleX(1);
+      }
+    }
+  }
+}
+
+::selection {
+  background: var(--color-brand-200);
+  color: var(--color-brand-950);
+}
+
+/* Clear outline for people who use the keyboard. */
+:focus-visible {
+  outline: 3px solid var(--color-accent-500);
+  outline-offset: 2px;
+}
+
+/* "See how we clear pests" cartoon on the home page (components/sections/PestControlDemoSection.tsx).
+   One loop is 10 seconds: 0-38% pests crawl in, 36-64% spray, 44-56% pests die, 66-95% green tick.
+   Without motion (or if the visitor asked for less motion) only the final picture shows: no pests, green tick. */
+.demo-bug,
+.demo-puff,
+.demo-cone {
+  opacity: 0;
+}
+
+.demo-bug,
+.demo-puff,
+.demo-badge,
+.demo-legs-walk,
+.demo-legs-dead {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.demo-legs-dead {
+  opacity: 0;
+}
+
+.demo-arm {
+  transform-box: view-box;
+  transform-origin: 215px 125px;
+  transform: rotate(14deg);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .demo-bug {
+    animation: demo-bug-life 10s linear infinite;
+  }
+
+  .demo-legs-walk {
+    animation:
+      demo-legs-wiggle 0.28s ease-in-out infinite alternate,
+      demo-legs-walk-visible 10s linear infinite;
+  }
+
+  .demo-legs-dead {
+    animation: demo-legs-dead-visible 10s linear infinite;
+  }
+
+  .demo-puff {
+    animation: demo-puff 10s ease-out infinite;
+  }
+
+  .demo-cone {
+    animation: demo-cone 10s ease-out infinite;
+  }
+
+  .demo-arm {
+    animation: demo-arm 10s ease-in-out infinite;
+  }
+
+  .demo-badge {
+    animation: demo-badge 10s ease-out infinite;
+  }
+
+  @keyframes demo-bug-life {
+    0% {
+      opacity: 0;
+      transform: translateX(var(--start)) rotate(0deg);
+    }
+    4% {
+      opacity: 1;
+    }
+    38% {
+      opacity: 1;
+      transform: translateX(0) rotate(0deg);
+    }
+    42% {
+      transform: translateX(-5px) rotate(-9deg);
+    }
+    46% {
+      transform: translateX(4px) rotate(9deg);
+    }
+    50% {
+      transform: translateX(-4px) rotate(-11deg);
+    }
+    55% {
+      transform: translateX(0) rotate(180deg);
+    }
+    80% {
+      opacity: 1;
+      transform: translateX(0) rotate(180deg);
+    }
+    88%,
+    100% {
+      opacity: 0;
+      transform: translateX(0) rotate(180deg);
+    }
+  }
+
+  @keyframes demo-legs-wiggle {
+    from {
+      transform: scaleY(0.75);
+    }
+    to {
+      transform: scaleY(1.1);
+    }
+  }
+
+  @keyframes demo-legs-walk-visible {
+    0%,
+    41% {
+      opacity: 1;
+    }
+    42%,
+    100% {
+      opacity: 0;
+    }
+  }
+
+  @keyframes demo-legs-dead-visible {
+    0%,
+    53% {
+      opacity: 0;
+    }
+    55%,
+    100% {
+      opacity: 1;
+    }
+  }
+
+  @keyframes demo-puff {
+    0%,
+    34% {
+      opacity: 0;
+      transform: translate(0, 0) scale(0.3);
+    }
+    38% {
+      opacity: 0.9;
+    }
+    56% {
+      opacity: 0.55;
+      transform: translate(var(--reach), var(--fall)) scale(2.4);
+    }
+    64%,
+    100% {
+      opacity: 0;
+      transform: translate(var(--reach), var(--fall)) scale(3);
+    }
+  }
+
+  @keyframes demo-cone {
+    0%,
+    33% {
+      opacity: 0;
+    }
+    38% {
+      opacity: 0.35;
+    }
+    56% {
+      opacity: 0.25;
+    }
+    64%,
+    100% {
+      opacity: 0;
+    }
+  }
+
+  @keyframes demo-arm {
+    0%,
+    28% {
+      transform: rotate(14deg);
+    }
+    34% {
+      transform: rotate(-3deg);
+    }
+    40% {
+      transform: rotate(2deg);
+    }
+    46% {
+      transform: rotate(-3deg);
+    }
+    52% {
+      transform: rotate(2deg);
+    }
+    58% {
+      transform: rotate(-2deg);
+    }
+    66%,
+    100% {
+      transform: rotate(14deg);
+    }
+  }
+
+  @keyframes demo-badge {
+    0%,
+    64% {
+      opacity: 0;
+      transform: scale(0.3);
+    }
+    70% {
+      opacity: 1;
+      transform: scale(1.15);
+    }
+    74%,
+    93% {
+      opacity: 1;
+      transform: scale(1);
+    }
+    100% {
+      opacity: 0;
+      transform: scale(1);
+    }
+  }
+}
+
+/* Termite pipe drawing (components/ui/TermitePipeDiagram.tsx): medicine moving inside the pipes, termites stopped at the protected soil.
+   Without motion (or if the visitor asked for less motion) the drawing stays still. */
+.pipe-flow {
+  stroke-dasharray: 10 14;
+}
+
+.termite-walk {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .pipe-flow {
+    animation: pipe-flow 1.2s linear infinite;
+  }
+
+  .termite-walk {
+    animation: termite-walk 4s ease-in-out infinite;
+  }
+
+  @keyframes pipe-flow {
+    to {
+      stroke-dashoffset: -24;
+    }
+  }
+
+  /* Walks towards the protected soil, stops, then turns back. */
+  @keyframes termite-walk {
+    0%,
+    100% {
+      transform: translateX(0);
+    }
+    55%,
+    65% {
+      transform: translateX(46px);
+    }
+  }
+}
+
+/*
+ * Home banner card: small animations that repeat by themselves every few seconds.
+ * Only for visitors who have not asked their device for less motion.
+ */
+@media (prefers-reduced-motion: no-preference) {
+  /* A soft light sweeps across the glass card. */
+  .hero-card-shine {
+    animation: hero-card-shine 8s ease-in-out 2s infinite;
+  }
+
+  /* The gold Call Now button sends out a glowing ring. */
+  .hero-call-pulse {
+    animation: hero-call-pulse 6s ease-out 3s infinite;
+  }
+
+  /* Phone and WhatsApp icons give a little shake. Set --hop-delay on the icon to start it later. */
+  .hero-icon-wiggle {
+    animation: hero-icon-wiggle 6s ease-in-out infinite;
+    animation-delay: var(--hop-delay, 3s);
+  }
+
+  /* The three small icons under the buttons hop one after another. */
+  .hero-trust-icon {
+    animation: hero-trust-hop 6s ease-in-out infinite;
+    animation-delay: var(--hop-delay, 0s);
+  }
+
+  @keyframes hero-card-shine {
+    0% {
+      left: -45%;
+    }
+    22%,
+    100% {
+      left: 130%;
+    }
+  }
+
+  @keyframes hero-call-pulse {
+    0% {
+      box-shadow: 0 0 0 0 rgb(251 191 36 / 0.6);
+    }
+    18%,
+    100% {
+      box-shadow: 0 0 0 16px rgb(251 191 36 / 0);
+    }
+  }
+
+  @keyframes hero-icon-wiggle {
+    0%,
+    20%,
+    100% {
+      transform: rotate(0);
+    }
+    4% {
+      transform: rotate(-16deg) scale(1.15);
+    }
+    8% {
+      transform: rotate(14deg) scale(1.15);
+    }
+    12% {
+      transform: rotate(-8deg);
+    }
+    16% {
+      transform: rotate(4deg);
+    }
+  }
+
+  @keyframes hero-trust-hop {
+    0%,
+    14%,
+    100% {
+      transform: translateY(0) scale(1);
+    }
+    5% {
+      transform: translateY(-5px) scale(1.25);
+    }
+    10% {
+      transform: translateY(0) scale(1);
+    }
+  }
+}
+
+/*
+ * Home cartoon, termite pipe system part (components/sections/PestControlDemoSection.tsx). Same 10 second loop as above:
+ * 18-40% technician 2 pumps, medicine runs through the hose and pipes, the protected soil appears;
+ * 38-55% termites reach the protected soil and stop; 93-100% everything fades before the loop starts again.
+ * Without motion (or if the visitor asked for less motion) the protected soil stays visible and the moving medicine is hidden.
+ */
+.demo-flow {
+  stroke-dasharray: 10 14;
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .demo-flow {
+    animation:
+      pipe-flow 1.2s linear infinite,
+      demo-flow-visible 10s linear infinite;
+  }
+
+  .demo-barrier {
+    animation: demo-barrier 10s ease-out infinite;
+  }
+
+  .demo-pump {
+    animation: demo-pump 10s ease-in-out infinite;
+  }
+
+  @keyframes demo-flow-visible {
+    0%,
+    18% {
+      opacity: 0;
+    }
+    22%,
+    66% {
+      opacity: 1;
+    }
+    72%,
+    100% {
+      opacity: 0;
+    }
+  }
+
+  @keyframes demo-barrier {
+    0%,
+    18% {
+      opacity: 0;
+    }
+    40%,
+    90% {
+      opacity: 1;
+    }
+    97%,
+    100% {
+      opacity: 0;
+    }
+  }
+
+  /* Pumping: the arm, pump rod and handle go down and up four times. */
+  @keyframes demo-pump {
+    0%,
+    18%,
+    26%,
+    34%,
+    42%,
+    50%,
+    100% {
+      transform: translateY(0);
+    }
+    22%,
+    30%,
+    38%,
+    46% {
+      transform: translateY(8px);
+    }
+  }
+}
+
+/* Moving dashes in the middle of the faint road behind the Areas page (RoadBackground). Standing still when the visitor prefers less motion. */
+@media (prefers-reduced-motion: no-preference) {
+  .road-dash {
+    animation: road-dash-move 4s linear infinite;
+  }
+}
+
+@keyframes road-dash-move {
+  to {
+    stroke-dashoffset: -96;
+  }
+}
+
+/* Live animation on the 3D termite picture (TermiteImageScene). Without motion, the termites stand still at the barrier. */
+.termite-walker {
+  transform: translate(var(--dx), var(--dy));
+}
+
+.termite-body {
+  fill: #ef4444;
+}
+
+.termite-pipe-flow {
+  stroke-dashoffset: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .termite-walker {
+    animation: termite-walk 9s linear infinite;
+    animation-delay: var(--walk-delay);
+  }
+
+  .termite-body {
+    animation: termite-color 9s linear infinite;
+    animation-delay: var(--walk-delay);
+  }
+
+  .termite-cross {
+    animation: termite-cross 9s linear infinite;
+    animation-delay: var(--walk-delay);
+  }
+
+  .termite-pipe-flow {
+    animation: termite-pipe-flow 1.6s linear infinite;
+  }
+}
+
+@keyframes termite-walk {
+  0% {
+    transform: translate(0, 0);
+    opacity: 0;
+  }
+  5% {
+    opacity: 1;
+  }
+  70%,
+  90% {
+    transform: translate(var(--dx), var(--dy));
+    opacity: 1;
+  }
+  100% {
+    transform: translate(var(--dx), var(--dy));
+    opacity: 0;
+  }
+}
+
+@keyframes termite-color {
+  0%,
+  69% {
+    fill: #d9a35a;
+  }
+  70%,
+  100% {
+    fill: #ef4444;
+  }
+}
+
+@keyframes termite-cross {
+  0%,
+  69% {
+    opacity: 0;
+  }
+  70%,
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes termite-pipe-flow {
+  to {
+    stroke-dashoffset: -26;
+  }
+}

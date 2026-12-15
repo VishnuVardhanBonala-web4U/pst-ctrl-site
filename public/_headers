@@ -1,0 +1,12 @@
+# Settings that Netlify reads when the website is online (they do nothing on your computer).
+
+# Safety settings for every page
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+# Files in this folder never change once built, so browsers can keep them for a year (faster repeat visits)
+/_next/static/*
+  Cache-Control: public, max-age=31536000, immutable

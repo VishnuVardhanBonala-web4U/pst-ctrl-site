@@ -1,0 +1,6 @@
+# Netlify redirects (they do nothing on your computer).
+# The "/" address goes straight to the visitor's language on the server, so Google and Bing
+# land on a real page at once (the "!" makes it work even though a "/" page file exists).
+/  /hi/  302!  Language=hi
+/  /te/  302!  Language=te
+/  /en/  302!
